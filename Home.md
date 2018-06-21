@@ -7,3 +7,7 @@ This repo was created:
 * To show pull requests
 * To show issues
 * To show wiki's
+
+## Contribute
+
+For more detail information about how to contribute, please visit [this website](https://github.com/ewegwag/githubpractice/wiki/How-to-Contribute)
